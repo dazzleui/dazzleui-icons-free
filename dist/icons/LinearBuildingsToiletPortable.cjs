@@ -1,0 +1,7 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.LinearBuildingsToiletPortable = LinearBuildingsToiletPortable;
+const jsx_runtime_1 = require("react/jsx-runtime");
+function LinearBuildingsToiletPortable(props) {
+    return ((0, jsx_runtime_1.jsx)("svg", { viewBox: "0 0 24 24", fill: "none", xmlns: "http://www.w3.org/2000/svg", ...props, children: (0, jsx_runtime_1.jsx)("path", { d: "M7 7H17M7 21V4.6C7 4.03995 7 3.75992 7.10899 3.54601C7.20487 3.35785 7.35785 3.20487 7.54601 3.10899C7.75992 3 8.03995 3 8.6 3H15.4C15.9601 3 16.2401 3 16.454 3.10899C16.6422 3.20487 16.7951 3.35785 16.891 3.54601C17 3.75992 17 4.03995 17 4.6V21M7 19H17M14 13H14.01", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", stroke: "currentColor" }) }));
+}

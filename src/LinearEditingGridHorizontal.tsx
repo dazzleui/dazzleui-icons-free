@@ -1,0 +1,4 @@
+import type {SVGProps} from "react";
+export function LinearEditingGridHorizontal(props:SVGProps<SVGSVGElement>){return (<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" {...props}>
+<path d="M3.5 10H6.5V7H3.5V10ZM3.5 17H6.5V14H3.5V17ZM10.5 10H13.5V7H10.5V10ZM10.5 17H13.5V14H10.5V17ZM17.5 10H20.5V7H17.5V10ZM17.5 17H20.5V14H17.5V17Z" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" stroke="currentColor"/>
+</svg>);}

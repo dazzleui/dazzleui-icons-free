@@ -1,0 +1,7 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.LinearHolidaysSantaGlove = LinearHolidaysSantaGlove;
+const jsx_runtime_1 = require("react/jsx-runtime");
+function LinearHolidaysSantaGlove(props) {
+    return ((0, jsx_runtime_1.jsx)("svg", { viewBox: "0 0 24 24", fill: "none", xmlns: "http://www.w3.org/2000/svg", ...props, children: (0, jsx_runtime_1.jsx)("path", { d: "M5 17H17M5 17C3.89543 17 3 17.8954 3 19C3 20.1046 3.89543 21 5 21H17C18.1046 21 19 20.1046 19 19C19 17.8954 18.1046 17 17 17M5 17V10M17 17L17 14L20.0783 11.5373C21.1492 10.6806 21.3347 9.11287 20.5118 8.01574C19.6834 6.91117 18.1046 6.67157 17 7.5M17 9.42857V9C17 5.68629 14.3137 3 11 3C7.68629 3 5 5.68629 5 9V12", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", stroke: "currentColor" }) }));
+}

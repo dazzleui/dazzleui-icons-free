@@ -1,0 +1,4 @@
+import { jsx as _jsx } from "react/jsx-runtime";
+export function LinearFilesFileSlash(props) {
+    return (_jsx("svg", { viewBox: "0 0 24 24", fill: "none", xmlns: "http://www.w3.org/2000/svg", ...props, children: _jsx("path", { d: "M3 3L5 5M5 5L19 19M5 5V17.8C5 18.9201 5 19.4802 5.21799 19.908C5.40973 20.2843 5.71569 20.5903 6.09202 20.782C6.51984 21 7.0799 21 8.2 21H17C18.1046 21 19 20.1046 19 19M19 19L21 21M19 14V9L13 3H8.5M19 9H14.6C14.0399 9 13.7599 9 13.546 8.89101C13.3578 8.79513 13.2049 8.64215 13.109 8.45399C13 8.24008 13 7.96005 13 7.4V3", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", stroke: "currentColor" }) }));
+}

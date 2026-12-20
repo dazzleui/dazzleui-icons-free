@@ -1,0 +1,7 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.LinearCodingNotdef = LinearCodingNotdef;
+const jsx_runtime_1 = require("react/jsx-runtime");
+function LinearCodingNotdef(props) {
+    return ((0, jsx_runtime_1.jsx)("svg", { viewBox: "0 0 24 24", fill: "none", xmlns: "http://www.w3.org/2000/svg", ...props, children: (0, jsx_runtime_1.jsx)("path", { d: "M18.4856 20.3391C18.6021 20.2097 18.702 20.065 18.782 19.908C19 19.4802 19 18.9201 19 17.8V6.2C19 5.0799 19 4.51984 18.782 4.09202C18.7031 3.93719 18.6049 3.79428 18.4904 3.66632C18.3266 3.48327 18.1295 3.33085 17.908 3.21799C17.4802 3 16.9201 3 15.8 3H8.2C7.0799 3 6.51984 3 6.09202 3.21799C5.87052 3.33085 5.6734 3.48327 5.50959 3.66632M18.4904 3.66632L5.51441 20.339M5.50959 3.66632C5.3951 3.79428 5.29687 3.93719 5.21799 4.09202C5 4.51984 5 5.07989 5 6.2V17.8C5 18.9201 5 19.4802 5.21799 19.908C5.29798 20.065 5.39785 20.2097 5.51441 20.339M5.50959 3.66632L18.4856 20.3391M5.51441 20.339C5.67726 20.5197 5.87269 20.6703 6.09202 20.782C6.51984 21 7.07989 21 8.2 21H15.8C16.9201 21 17.4802 21 17.908 20.782C18.1273 20.6703 18.3227 20.5197 18.4856 20.3391", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", stroke: "currentColor" }) }));
+}

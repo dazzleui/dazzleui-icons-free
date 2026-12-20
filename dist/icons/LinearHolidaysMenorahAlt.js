@@ -1,0 +1,4 @@
+import { jsx as _jsx } from "react/jsx-runtime";
+export function LinearHolidaysMenorahAlt(props) {
+    return (_jsx("svg", { viewBox: "0 0 24 24", fill: "none", xmlns: "http://www.w3.org/2000/svg", ...props, children: _jsx("path", { d: "M4 9V13.8C4 14.9201 4 15.4802 4.21799 15.908C4.40973 16.2843 4.71569 16.5903 5.09202 16.782C5.51984 17 6.0799 17 7.2 17H16.8C17.9201 17 18.4802 17 18.908 16.782C19.2843 16.5903 19.5903 16.2843 19.782 15.908C20 15.4802 20 14.9201 20 13.8V9M12 21V7M16 17V9M8 17V9M20 6V5M4 6V5M12 4V3M16 6V5M8 6V5M8 21H16", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", stroke: "currentColor" }) }));
+}

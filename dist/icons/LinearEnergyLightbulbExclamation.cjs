@@ -1,0 +1,7 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.LinearEnergyLightbulbExclamation = LinearEnergyLightbulbExclamation;
+const jsx_runtime_1 = require("react/jsx-runtime");
+function LinearEnergyLightbulbExclamation(props) {
+    return ((0, jsx_runtime_1.jsx)("svg", { viewBox: "0 0 24 24", fill: "none", xmlns: "http://www.w3.org/2000/svg", ...props, children: (0, jsx_runtime_1.jsx)("path", { d: "M12 7V10M12 13H12.01M15 17V18C15 18.9319 15 19.3978 14.8478 19.7654C14.6448 20.2554 14.2554 20.6448 13.7654 20.8478C13.3978 21 12.9319 21 12 21C11.0681 21 10.6022 21 10.2346 20.8478C9.74458 20.6448 9.35523 20.2554 9.15224 19.7654C9 19.3978 9 18.9319 9 18V17M5 10.2414C5 6.24208 8.13401 3 12 3C15.866 3 19 6.24208 19 10.2414C19 13.2108 17.2723 15.8826 14.8 17H9.2C6.72773 15.8826 5 13.2108 5 10.2414Z", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", stroke: "currentColor" }) }));
+}

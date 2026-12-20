@@ -1,0 +1,4 @@
+import type {SVGProps} from "react";
+export function LinearTimeClockSnooze(props:SVGProps<SVGSVGElement>){return (<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" {...props}>
+<path d="M3 5.5L5 3.5M21 5.5L19 3.5M10 10.5H14L10 14.5H14M20 12.5C20 16.9183 16.4183 20.5 12 20.5C7.58172 20.5 4 16.9183 4 12.5C4 8.08172 7.58172 4.5 12 4.5C16.4183 4.5 20 8.08172 20 12.5Z" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" stroke="currentColor"/>
+</svg>);}

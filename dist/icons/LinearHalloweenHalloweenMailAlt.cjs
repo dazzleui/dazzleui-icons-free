@@ -1,0 +1,7 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.LinearHalloweenHalloweenMailAlt = LinearHalloweenHalloweenMailAlt;
+const jsx_runtime_1 = require("react/jsx-runtime");
+function LinearHalloweenHalloweenMailAlt(props) {
+    return ((0, jsx_runtime_1.jsx)("svg", { viewBox: "0 0 24 24", fill: "none", xmlns: "http://www.w3.org/2000/svg", ...props, children: (0, jsx_runtime_1.jsx)("path", { d: "M3 12V14L4 15M4 15L7 14L9 15M4 15L3 16M7 6L5 5H3V9L12 13L21 9V5H12M7 6L9 8M7 6L9 5M21 17V19H19M21 13H19C18.4477 13 18 13.4477 18 14C18 14.5523 17.5523 15 17 15H16.5C15.6716 15 15 15.6716 15 16.5V17C15 18.1046 14.1046 19 13 19H3", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", stroke: "currentColor" }) }));
+}

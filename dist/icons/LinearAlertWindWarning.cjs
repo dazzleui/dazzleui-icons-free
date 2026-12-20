@@ -1,0 +1,7 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.LinearAlertWindWarning = LinearAlertWindWarning;
+const jsx_runtime_1 = require("react/jsx-runtime");
+function LinearAlertWindWarning(props) {
+    return ((0, jsx_runtime_1.jsx)("svg", { viewBox: "0 0 24 24", fill: "none", xmlns: "http://www.w3.org/2000/svg", ...props, children: (0, jsx_runtime_1.jsx)("path", { d: "M11.0005 16C10.1647 16.6279 9.12582 17 8 17C5.23858 17 3 14.7614 3 12C3 9.23858 5.23858 7 8 7C10.0503 7 11.8124 8.2341 12.584 10M8 10V11M8 14H8.01M16 10H18.5C19.8807 10 21 8.88071 21 7.5C21 6.11929 19.8807 5 18.5 5H17M11 13H18C19.6569 13 21 14.3431 21 16C21 17.6569 19.6569 19 18 19H16", strokeWidth: "2", strokeLinecap: "round", stroke: "currentColor" }) }));
+}

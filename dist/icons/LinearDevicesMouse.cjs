@@ -1,0 +1,7 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.LinearDevicesMouse = LinearDevicesMouse;
+const jsx_runtime_1 = require("react/jsx-runtime");
+function LinearDevicesMouse(props) {
+    return ((0, jsx_runtime_1.jsx)("svg", { viewBox: "0 0 24 24", fill: "none", xmlns: "http://www.w3.org/2000/svg", ...props, children: (0, jsx_runtime_1.jsx)("path", { d: "M13.3631 21C10.4012 21 8 18.5989 8 15.6369V5.67924C8 3.81038 9.7563 2.4391 11.5694 2.89236L16.6422 4.16057C18.6156 4.65392 20 6.42702 20 8.46115V14.3631C20 18.0286 17.0286 21 13.3631 21ZM13.3631 21H13C8.02944 21 4 17.8223 4 13.9024C4 11.4416 5.58803 9.27327 8 8.00002M14 8.00002V10", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", stroke: "currentColor" }) }));
+}

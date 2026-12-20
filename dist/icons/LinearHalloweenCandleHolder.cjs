@@ -1,0 +1,7 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.LinearHalloweenCandleHolder = LinearHalloweenCandleHolder;
+const jsx_runtime_1 = require("react/jsx-runtime");
+function LinearHalloweenCandleHolder(props) {
+    return ((0, jsx_runtime_1.jsx)("svg", { viewBox: "0 0 24 24", fill: "none", xmlns: "http://www.w3.org/2000/svg", ...props, children: (0, jsx_runtime_1.jsx)("path", { d: "M13 21V11H5V21M19 21C20.1046 21 21 20.1046 21 19C21 17.8954 20.1046 17 19 17C17.8954 17 17 17.8954 17 19C17 20.1046 17.8954 21 19 21ZM19 21H3M8 11V14M9 8C9.89682 8 10.6558 7.40972 10.9095 6.59649C11.0272 6.21956 10.8831 5.82469 10.6641 5.49615L9 3L7.3359 5.49615C7.11688 5.82469 6.97284 6.21956 7.09046 6.59649C7.34423 7.40972 8.10318 8 9 8Z", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", stroke: "currentColor" }) }));
+}

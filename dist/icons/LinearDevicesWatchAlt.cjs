@@ -1,0 +1,7 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.LinearDevicesWatchAlt = LinearDevicesWatchAlt;
+const jsx_runtime_1 = require("react/jsx-runtime");
+function LinearDevicesWatchAlt(props) {
+    return ((0, jsx_runtime_1.jsx)("svg", { viewBox: "0 0 24 24", fill: "none", xmlns: "http://www.w3.org/2000/svg", ...props, children: (0, jsx_runtime_1.jsx)("path", { d: "M12 9.5V12L14 13.5M7.93178 17.7957C7.82838 17.761 7.73112 17.7205 7.63803 17.673C7.07354 17.3854 6.6146 16.9265 6.32698 16.362C6 15.7202 6 14.8802 6 13.2V10.8C6 9.11984 6 8.27976 6.32698 7.63803C6.6146 7.07354 7.07354 6.6146 7.63803 6.32698C7.73116 6.27953 7.82847 6.23896 7.93191 6.20428C8.54129 6 9.36367 6 10.8 6H13.2C14.6363 6 15.4587 6 16.0681 6.20429C16.1715 6.23897 16.2688 6.27953 16.362 6.32698C16.9265 6.6146 17.3854 7.07354 17.673 7.63803C18 8.27976 18 9.11984 18 10.8V13.2C18 14.8802 18 15.7202 17.673 16.362C17.3854 16.9265 16.9265 17.3854 16.362 17.673C16.2688 17.7205 16.1715 17.7611 16.068 17.7958C15.4586 18 14.6362 18 13.2 18H10.8C9.36356 18 8.54116 18 7.93178 17.7957ZM7.93191 6.20428L9.00003 3H15L16.0681 6.20429M7.93178 17.7957L8.9996 21H14.9996L16.068 17.7958", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", stroke: "currentColor" }) }));
+}

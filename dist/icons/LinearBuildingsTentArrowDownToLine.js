@@ -1,0 +1,4 @@
+import { jsx as _jsx } from "react/jsx-runtime";
+export function LinearBuildingsTentArrowDownToLine(props) {
+    return (_jsx("svg", { viewBox: "0 0 24 24", fill: "none", xmlns: "http://www.w3.org/2000/svg", ...props, children: _jsx("path", { d: "M5 3V9M7 7L5 9L3 7M3 21H6M6 21H13M20 21L19.1566 14.253C19.0987 13.79 19.0698 13.5584 18.9922 13.3457C18.9233 13.157 18.8265 12.9798 18.7048 12.82C18.5677 12.6397 18.3884 12.4904 18.0299 12.1916L13 8L7.97007 12.1916C7.61157 12.4904 7.43232 12.6397 7.29516 12.82C7.17353 12.9798 7.07667 13.157 7.00783 13.3457C6.9302 13.5584 6.90126 13.7899 6.84337 14.253L6 21M13 21H17M13 21V15M17 21H20M17 21L13 15M20 21H21M13 8V15", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", stroke: "currentColor" }) }));
+}

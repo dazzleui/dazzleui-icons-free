@@ -1,0 +1,25 @@
+{
+  "name": "@dazzleui/icons-free",
+  "version": "1.6.0",
+  "type": "module",
+  "sideEffects": false,
+  "private": true,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ]
+}
