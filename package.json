@@ -3,7 +3,11 @@
   "version": "1.6.0",
   "type": "module",
   "sideEffects": false,
-  "private": true,
+  "private": false,
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
