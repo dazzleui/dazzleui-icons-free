@@ -1,0 +1,8 @@
+import {createElement} from "react";
+import {LinearShapesHexagonAlt1} from "../icons/LinearShapesHexagonAlt1.js";
+const styles={linear:LinearShapesHexagonAlt1};
+function HexagonAlt1({size=24,variant="linear",...props}){
+ const Component=Object.prototype.hasOwnProperty.call(styles,variant)?styles[variant]:styles.linear;
+ return createElement(Component,{width:size,height:size,...props});
+}
+export {HexagonAlt1};

@@ -1,0 +1,8 @@
+const {createElement}=require("react");
+const {LinearDevicesMouseAlt2}=require("../icons/LinearDevicesMouseAlt2.cjs");
+const styles={linear:LinearDevicesMouseAlt2};
+function MouseAlt2({size=24,variant="linear",...props}){
+ const Component=Object.prototype.hasOwnProperty.call(styles,variant)?styles[variant]:styles.linear;
+ return createElement(Component,{width:size,height:size,...props});
+}
+exports.MouseAlt2=MouseAlt2;

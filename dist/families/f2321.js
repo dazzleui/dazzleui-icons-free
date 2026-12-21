@@ -1,0 +1,8 @@
+import {createElement} from "react";
+import {LinearDevicesLaptopArrowDownAlt} from "../icons/LinearDevicesLaptopArrowDownAlt.js";
+const styles={linear:LinearDevicesLaptopArrowDownAlt};
+function LaptopArrowDownAlt({size=24,variant="linear",...props}){
+ const Component=Object.prototype.hasOwnProperty.call(styles,variant)?styles[variant]:styles.linear;
+ return createElement(Component,{width:size,height:size,...props});
+}
+export {LaptopArrowDownAlt};

@@ -1,0 +1,8 @@
+import {createElement} from "react";
+import {LinearAutomotiveGauge} from "../icons/LinearAutomotiveGauge.js";
+const styles={linear:LinearAutomotiveGauge};
+function Gauge({size=24,variant="linear",...props}){
+ const Component=Object.prototype.hasOwnProperty.call(styles,variant)?styles[variant]:styles.linear;
+ return createElement(Component,{width:size,height:size,...props});
+}
+export {Gauge};

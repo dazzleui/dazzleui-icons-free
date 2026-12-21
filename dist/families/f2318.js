@@ -1,0 +1,8 @@
+import {createElement} from "react";
+import {LinearDevicesLaptopAlt1} from "../icons/LinearDevicesLaptopAlt1.js";
+const styles={linear:LinearDevicesLaptopAlt1};
+function LaptopAlt1({size=24,variant="linear",...props}){
+ const Component=Object.prototype.hasOwnProperty.call(styles,variant)?styles[variant]:styles.linear;
+ return createElement(Component,{width:size,height:size,...props});
+}
+export {LaptopAlt1};

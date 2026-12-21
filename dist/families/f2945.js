@@ -1,0 +1,8 @@
+import {createElement} from "react";
+import {LinearMediaPlaybackBackwardFast} from "../icons/LinearMediaPlaybackBackwardFast.js";
+const styles={linear:LinearMediaPlaybackBackwardFast};
+function BackwardFast({size=24,variant="linear",...props}){
+ const Component=Object.prototype.hasOwnProperty.call(styles,variant)?styles[variant]:styles.linear;
+ return createElement(Component,{width:size,height:size,...props});
+}
+export {BackwardFast};

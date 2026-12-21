@@ -1,6 +1,6 @@
 {
   "name": "@dazzleui/icons-free",
-  "version": "1.6.0",
+  "version": "1.6.2",
   "type": "module",
   "sideEffects": false,
   "private": false,
@@ -16,7 +16,8 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js",
       "require": "./dist/index.cjs"
-    }
+    },
+    "./catalog.json": "./catalog.json"
   },
   "peerDependencies": {
     "react": ">=18"
@@ -24,6 +25,41 @@
   "files": [
     "dist",
     "src",
-    "README.md"
-  ]
+    "README.md",
+    "catalog.json",
+    "LICENSE"
+  ],
+  "description": "1,718 customizable Linear SVG icons for React and TypeScript, with tree-shakable imports and an optional Smart Search catalog. Free for personal, non-commercial projects.",
+  "keywords": [
+    "react",
+    "icons",
+    "svg-icons",
+    "icon-library",
+    "react-icons",
+    "typescript",
+    "figma",
+    "design-system",
+    "ui-icons",
+    "icon-pack",
+    "dazzle-ui",
+    "dazzleui",
+    "svg",
+    "linear-icons",
+    "react-components",
+    "tree-shaking",
+    "icon-search"
+  ],
+  "homepage": "https://dazzleui.pro/react-icons?utm_source=npm&utm_medium=referral&utm_campaign=icons_free_v1_6",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dazzleui/dazzleui-icons-free.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dazzleui/dazzleui-icons-free/issues"
+  },
+  "author": "Dazzle UI <hello@dazzleui.pro> (https://dazzleui.pro)",
+  "license": "SEE LICENSE IN LICENSE",
+  "scripts": {
+    "test": "node scripts/verify.mjs"
+  }
 }

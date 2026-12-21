@@ -1,0 +1,8 @@
+import {createElement} from "react";
+import {LinearFilesFilesAlt1} from "../icons/LinearFilesFilesAlt1.js";
+const styles={linear:LinearFilesFilesAlt1};
+function FilesAlt1({size=24,variant="linear",...props}){
+ const Component=Object.prototype.hasOwnProperty.call(styles,variant)?styles[variant]:styles.linear;
+ return createElement(Component,{width:size,height:size,...props});
+}
+export {FilesAlt1};
