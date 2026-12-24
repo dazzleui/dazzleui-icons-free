@@ -1,4 +1,4 @@
 import type {SVGProps} from "react";
 export function LinearCodingBracketsRound(props:SVGProps<SVGSVGElement>){return (<svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" {...props}>
-<path d="M8.61914 3C6.37761 5.33579 5 8.50702 5 12C5 15.493 6.37761 18.6642 8.61914 21M15.3809 3C17.6224 5.33579 19 8.50702 19 12C19 15.493 17.6224 18.6642 15.3809 21" strokeWidth="2" strokeLinecap="round" stroke="currentColor"/>
+<path d="M8.61914 3C6.37761 5.33579 5 8.50702 5 12C5 15.493 6.37761 18.6642 8.61914 21M15.3809 3C17.6224 5.33579 19 8.50702 19 12C19 15.493 17.6224 18.6642 15.3809 21" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" stroke="currentColor"/>
 </svg>);}
